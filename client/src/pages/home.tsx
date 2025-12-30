@@ -276,17 +276,17 @@ const SocialProof = () => {
     {
       name: "Carlos Mamani",
       label: "Cliente Verificado - La Paz",
-      text: "Tinha medo de instalar gás em casa, mas o Evan explicou tudo. Serviço muito limpo, rápido e seguro. Agora meus filhos tomam banho quente sem preocupação."
+      text: "Tenía miedo de instalar gas en casa, pero Evan me explicó todo. Servicio muy limpio, rápido y seguro. Ahora mis hijos se bañan con agua caliente sin preocupaciones."
     },
     {
       name: "Lucia Fernandez",
       label: "Cliente Verificado - El Alto",
-      text: "Troquei meu chuveiro elétrico por este calefón e a conta de luz caiu pela metade. A água sai fervendo mesmo nos dias mais frios. Recomendo!"
+      text: "Cambié mi ducha eléctrica por este calefón y la factura de luz bajó a la mitad. El agua sale hirviendo incluso en los días más fríos de El Alto. ¡Lo recomiendo!"
     },
     {
       name: "Roberto S.",
       label: "Cliente Verificado - Zona Sur",
-      text: "Meu aquecedor antigo pifou no inverno. Chamei no WhatsApp e no dia seguinte já estavam instalando o novo. Atendimento de primeira."
+      text: "Mi calefón antiguo falló en pleno invierno. Les escribí al WhatsApp y al día siguiente ya estaban instalando el nuevo. Atención de primera calidad."
     }
   ];
 
