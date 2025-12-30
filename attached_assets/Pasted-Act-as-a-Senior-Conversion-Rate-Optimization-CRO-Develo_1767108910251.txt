@@ -1,0 +1,56 @@
+Act as a Senior Conversion Rate Optimization (CRO) Developer. Create a high-converting, mobile-first Landing Page for a local business in Bolivia called "Evan Gas".
+
+The goal is to sell Gas Water Heaters (Calefones) with installation included.
+
+### ASSETS INSTRUCTION:
+- I have uploaded the logo image file to the project folder named "logo.jpg" (or similar). Please use this image file in the Navbar.
+
+### TECH STACK:
+- HTML5
+- Tailwind CSS (use via CDN for simplicity)
+- JavaScript (for sticky elements and smooth scroll)
+- FontAwesome (for icons)
+
+### DESIGN SYSTEM (Dark & Industrial Mode):
+- Background: Dark Grey/Black (#111111 to #1A1A1A).
+- Primary Action Color (Buttons): Fire Orange (#FF4500 to #FF8C00) - based on the fire in the logo.
+- Trust/Accent Color: Gas Blue (#00AEEF) - based on the logo.
+- Typography: Sans-serif, bold headers, readable white text.
+
+### SECTIONS STRUCTURE (In this order):
+
+1. **Sticky Navbar:**
+   - Left: Display the uploaded logo image (max-height: 50px). If the image fails to load, fallback to text "Evan Gas".
+   - Right: Button "Llamar Ahora" (scales on mobile).
+
+2. **Hero Section (Above the fold):**
+   - Background image: Darkened photo of a happy person taking a hot shower or a technician.
+   - Headline (H1): "¡Agua Caliente Garantizada en La Paz!"
+   - Subheadline: "Venta e Instalación de Calefones. Precio Único: Equipo + Mano de Obra. Sin sorpresas."
+   - CTA Button (Large, Pulsing): "SOLICITAR PRESUPUESTO WHATSAPP" (Link to: https://wa.me/59164295101).
+
+3. **Comparison Section (The Hook):**
+   - Two columns.
+   - Left (Red X icon): "Otras Empresas" -> "Cobran instalación aparte", "Sin repuestos", "Atención lenta".
+   - Right (Green Check icon): "Evan Gas" -> "Instalación GRATIS incluida", "Garantía de 3 años", "Técnicos Certificados".
+
+4. **Pricing Table (The "Money" Section) - 3 Cards:**
+   - **Card 1 (12 Litros):** Title "Económico (1 Ducha)", Old Price "~~3.890 Bs~~", New Price "3.440 Bs", Feature: "Instalación Incluida".
+   - **Card 2 (16 Litros - Highlight this one):** Title "Familiar (2 Duchas)", Label "MÁS VENDIDO", Old Price "~~4.100 Bs~~", New Price "3.730 Bs", Feature: "Instalación Incluida".
+   - **Card 3 (20 Litros):** Title "Alta Potencia", Price "4.370 Bs", Feature: "Para Jacuzzi/Casas Grandes".
+   - *All cards must have a button: "Reservar por WhatsApp".*
+
+5. **Social Proof (Video Placeholder):**
+   - Title: "Lo que dicen nuestros clientes".
+   - Place a placeholder container for a video embed.
+
+6. **Footer:**
+   - Address: La Paz, Bolivia.
+   - Phone: +591 64295101.
+   - Copyright Evan Gas 2025.
+
+### CRITICAL FUNCTIONALITY:
+- **Sticky WhatsApp Button:** Create a floating WhatsApp icon button fixed at the bottom-right corner of the screen. It must shake/pulse every 5 seconds to catch attention.
+- **Responsiveness:** The pricing table must stack vertically on mobile screens.
+
+Please generate the complete, single-file HTML code with embedded CSS/JS.
