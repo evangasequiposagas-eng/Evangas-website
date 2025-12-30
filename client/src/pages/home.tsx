@@ -291,22 +291,33 @@ const SocialProof = () => {
     }
   ];
 
+  const videos = [
+    { id: "VCQBai_gLKo", title: "Adiós al Frío: 'Mis hijos felices'" },
+    { id: "Aw1jGOXvgkA", title: "Mira Cómo Trabajamos: Instalación Segura" },
+    { id: "lQtJBJ3Tv6Y", title: "Cliente Satisfecho: 'Rápido y Seguro'" }
+  ];
+
   return (
     <section className="py-20 bg-background border-t border-white/5">
       <div className="container mx-auto px-4 text-center">
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-12">Lo que dicen nuestros clientes</h2>
         
-        {/* Video Section */}
-        <div className="max-w-4xl mx-auto mb-16">
-          <video 
-            controls 
-            className="w-full rounded-lg shadow-xl" 
-            poster="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200"
-          >
-            <source src="video_testimonio.mp4" type="video/mp4" />
-            {/* Swap the src above when ready */}
-            Tu navegador no soporta videos.
-          </video>
+        {/* Videos Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20 max-w-6xl mx-auto">
+          {videos.map((video, index) => (
+            <div key={video.id} className={`flex flex-col gap-4 ${index === 1 ? 'md:scale-110 z-10' : ''}`}>
+              <div className="aspect-[9/16] w-full bg-card/30 rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                <iframe
+                  src={`https://www.youtube.com/embed/${video.id}`}
+                  title={video.title}
+                  className="w-full h-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                ></iframe>
+              </div>
+              <p className="text-white font-heading font-bold uppercase tracking-wider text-sm">{video.title}</p>
+            </div>
+          ))}
         </div>
 
         {/* Testimonials Grid */}
