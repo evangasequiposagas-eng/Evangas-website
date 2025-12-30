@@ -101,13 +101,14 @@ const Hero = () => {
             <motion.div
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
+                className="flex justify-center px-4"
             >
                 <Button 
                 size="xl" 
-                className="bg-primary hover:bg-accent text-white text-lg md:text-xl px-8 py-8 h-auto rounded-full font-bold shadow-[0_0_30px_rgba(255,69,0,0.4)] border-2 border-transparent hover:border-white/20 transition-all"
+                className="bg-primary hover:bg-accent text-white text-lg md:text-xl px-6 md:px-8 py-8 h-auto rounded-full font-bold shadow-[0_0_30px_rgba(255,69,0,0.4)] border-2 border-transparent hover:border-white/20 transition-all w-full max-w-sm md:max-w-none whitespace-normal text-center leading-tight"
                 onClick={() => window.open('https://wa.me/59164295101', '_blank')}
                 >
-                <WhatsAppIcon className="w-6 h-6 mr-3" />
+                <WhatsAppIcon className="w-6 h-6 mr-3 shrink-0" />
                 SOLICITAR PRESUPUESTO WHATSAPP
                 </Button>
             </motion.div>
