@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Check, X, Phone, Menu, Star } from "lucide-react";
+import { Check, X, Phone, Menu, Star, UserCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import logoImage from "@assets/527999808_122107899362958109_7407909558875464498_n_1767108924996.jpg";
@@ -320,9 +320,12 @@ const SocialProof = () => {
                       <Star className="w-4 h-4 fill-primary" />
                   </div>
                   <p className="text-gray-300 text-sm mb-6 flex-grow italic">"{t.text}"</p>
-                  <div>
-                    <p className="text-white font-bold text-sm">{t.name}</p>
-                    <p className="text-xs text-gray-500">{t.label}</p>
+                  <div className="flex items-center">
+                    <UserCircle className="w-10 h-10 text-primary mr-4 shrink-0" />
+                    <div>
+                      <p className="text-white font-bold text-sm">{t.name}</p>
+                      <p className="text-xs text-gray-500">{t.label}</p>
+                    </div>
                   </div>
               </div>
           ))}
