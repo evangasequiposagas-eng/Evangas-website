@@ -227,7 +227,7 @@ const PricingCard = ({
     <CardFooter>
       {highlight ? (
         <MagnetizeButton 
-          className="w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm bg-primary hover:bg-accent text-white py-4 h-auto"
+          className="w-full font-bold uppercase tracking-wide px-4 text-xs lg:text-sm bg-primary hover:bg-accent text-white py-4 h-auto min-h-[4rem] whitespace-normal leading-tight"
           onClick={() => window.open('https://wa.me/59164295101', '_blank')}
           icon={WhatsAppIcon as any}
         >
@@ -235,7 +235,7 @@ const PricingCard = ({
         </MagnetizeButton>
       ) : (
         <Button 
-          className={`w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
+          className={`w-full font-bold uppercase tracking-wide px-4 text-xs lg:text-sm h-auto min-h-[4rem] whitespace-normal leading-tight ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
           size="lg"
           onClick={() => window.open('https://wa.me/59164295101', '_blank')}
         >
