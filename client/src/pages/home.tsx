@@ -271,38 +271,66 @@ const Pricing = () => (
   </section>
 );
 
-const SocialProof = () => (
-  <section className="py-20 bg-background border-t border-white/5">
-    <div className="container mx-auto px-4 text-center">
-      <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-12">Lo que dicen nuestros clientes</h2>
-      <div className="max-w-4xl mx-auto aspect-video bg-card/30 rounded-2xl border-2 border-dashed border-white/10 flex items-center justify-center relative overflow-hidden group hover:border-primary/50 transition-colors cursor-pointer">
-        <div className="absolute inset-0 bg-gradient-to-tr from-black/60 to-transparent pointer-events-none" />
-        <div className="text-center p-8">
-            <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
-                <svg className="w-8 h-8 text-primary ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-            <p className="text-gray-400 text-lg">Video Testimonial de Clientes Satisfechos</p>
-            <p className="text-sm text-gray-600 mt-2">(Placeholder: Embed Video Here)</p>
+const SocialProof = () => {
+  const testimonials = [
+    {
+      name: "Carlos Mamani",
+      label: "Cliente Verificado - La Paz",
+      text: "Tinha medo de instalar gás em casa, mas o Evan explicou tudo. Serviço muito limpo, rápido e seguro. Agora meus filhos tomam banho quente sem preocupação."
+    },
+    {
+      name: "Lucia Fernandez",
+      label: "Cliente Verificado - El Alto",
+      text: "Troquei meu chuveiro elétrico por este calefón e a conta de luz caiu pela metade. A água sai fervendo mesmo nos dias mais frios. Recomendo!"
+    },
+    {
+      name: "Roberto S.",
+      label: "Cliente Verificado - Zona Sur",
+      text: "Meu aquecedor antigo pifou no inverno. Chamei no WhatsApp e no dia seguinte já estavam instalando o novo. Atendimento de primeira."
+    }
+  ];
+
+  return (
+    <section className="py-20 bg-background border-t border-white/5">
+      <div className="container mx-auto px-4 text-center">
+        <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-12">Lo que dicen nuestros clientes</h2>
+        
+        {/* Video Section */}
+        <div className="max-w-4xl mx-auto mb-16">
+          <video 
+            controls 
+            className="w-full rounded-lg shadow-xl" 
+            poster="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1200"
+          >
+            <source src="video_testimonio.mp4" type="video/mp4" />
+            {/* Swap the src above when ready */}
+            Tu navegador no soporta videos.
+          </video>
+        </div>
+
+        {/* Testimonials Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {testimonials.map((t, i) => (
+              <div key={i} className="bg-card p-6 rounded-xl border border-white/5 text-left flex flex-col h-full">
+                  <div className="flex gap-1 text-primary mb-3">
+                      <Star className="w-4 h-4 fill-primary" />
+                      <Star className="w-4 h-4 fill-primary" />
+                      <Star className="w-4 h-4 fill-primary" />
+                      <Star className="w-4 h-4 fill-primary" />
+                      <Star className="w-4 h-4 fill-primary" />
+                  </div>
+                  <p className="text-gray-300 text-sm mb-6 flex-grow italic">"{t.text}"</p>
+                  <div>
+                    <p className="text-white font-bold text-sm">{t.name}</p>
+                    <p className="text-xs text-gray-500">{t.label}</p>
+                  </div>
+              </div>
+          ))}
         </div>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-        {[1, 2, 3].map((i) => (
-            <div key={i} className="bg-card p-6 rounded-xl border border-white/5 text-left">
-                <div className="flex gap-1 text-primary mb-3">
-                    <Star className="w-4 h-4 fill-primary" />
-                    <Star className="w-4 h-4 fill-primary" />
-                    <Star className="w-4 h-4 fill-primary" />
-                    <Star className="w-4 h-4 fill-primary" />
-                    <Star className="w-4 h-4 fill-primary" />
-                </div>
-                <p className="text-gray-300 text-sm mb-4">"Excelente servicio, muy puntuales y el equipo funciona de maravilla. El agua sale hirviendo al instante."</p>
-                <p className="text-white font-bold text-sm">- Cliente Verificado</p>
-            </div>
-        ))}
-      </div>
-    </div>
-  </section>
-);
+    </section>
+  );
+};
 
 const Footer = () => (
   <footer className="py-12 bg-black border-t border-white/10 text-center md:text-left">
