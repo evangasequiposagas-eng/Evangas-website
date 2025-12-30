@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Check, X, Phone, Menu, Star, UserCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { MagnetizeButton } from "@/components/ui/magnetize-button";
 import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import logoImage from "@assets/527999808_122107899362958109_7407909558875464498_n_1767108924996.jpg";
 import heroImage from "@assets/generated_images/happy_person_in_hot_shower_dark_theme.png";
@@ -103,14 +104,13 @@ const Hero = () => {
                 whileTap={{ scale: 0.95 }}
                 className="flex justify-center px-4"
             >
-                <Button 
-                size="xl" 
+                <MagnetizeButton 
                 className="bg-primary hover:bg-accent text-white text-lg md:text-xl px-6 md:px-8 py-8 h-auto rounded-full font-bold shadow-[0_0_30px_rgba(255,69,0,0.4)] border-2 border-transparent hover:border-white/20 transition-all w-full max-w-sm md:max-w-none whitespace-normal text-center leading-tight"
                 onClick={() => window.open('https://wa.me/59164295101', '_blank')}
+                icon={WhatsAppIcon as any}
                 >
-                <WhatsAppIcon className="w-6 h-6 mr-3 shrink-0" />
                 SOLICITAR PRESUPUESTO WHATSAPP
-                </Button>
+                </MagnetizeButton>
             </motion.div>
             </motion.div>
         </div>
@@ -225,13 +225,23 @@ const PricingCard = ({
       </div>
     </CardContent>
     <CardFooter>
-      <Button 
-        className={`w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
-        size="lg"
-        onClick={() => window.open('https://wa.me/59164295101', '_blank')}
-      >
-        Reservar por WhatsApp
-      </Button>
+      {highlight ? (
+        <MagnetizeButton 
+          className="w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm bg-primary hover:bg-accent text-white py-4 h-auto"
+          onClick={() => window.open('https://wa.me/59164295101', '_blank')}
+          icon={WhatsAppIcon as any}
+        >
+          Reservar por WhatsApp
+        </MagnetizeButton>
+      ) : (
+        <Button 
+          className={`w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
+          size="lg"
+          onClick={() => window.open('https://wa.me/59164295101', '_blank')}
+        >
+          Reservar por WhatsApp
+        </Button>
+      )}
     </CardFooter>
   </Card>
 );
