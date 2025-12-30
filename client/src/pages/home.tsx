@@ -226,7 +226,7 @@ const PricingCard = ({
     </CardContent>
     <CardFooter>
       <Button 
-        className={`w-full font-bold uppercase tracking-wide ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
+        className={`w-full font-bold uppercase tracking-wide px-2 text-xs lg:text-sm ${highlight ? 'bg-primary hover:bg-accent text-white' : 'bg-white/10 hover:bg-white/20 text-white'}`}
         size="lg"
         onClick={() => window.open('https://wa.me/59164295101', '_blank')}
       >
@@ -359,7 +359,7 @@ const Footer = () => (
             <div>
                 <h4 className="text-white font-bold mb-4 uppercase text-sm tracking-wider">Contacto</h4>
                 <ul className="space-y-2 text-gray-400 text-sm">
-                    <li>La Paz, Bolivia</li>
+                    <li>Av. 6 de Agosto, La Paz, Bolivia</li>
                     <li>Tel: +591 64295101</li>
                     <li>ventas@evangas.com</li>
                 </ul>
